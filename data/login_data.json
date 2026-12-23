@@ -1,0 +1,37 @@
+[
+  {
+    "username": "user123",
+    "password": "user123",
+    "status": 200,
+    "errno": 0,
+    "errmsg": "成功"
+  },
+  {
+    "username": "",
+    "password": "user123",
+    "status": 200,
+    "errno": 700,
+    "errmsg": "不存在"
+  },
+  {
+    "username": "user666",
+    "password": "user123",
+    "status": 200,
+    "errno": 700,
+    "errmsg": "不存在"
+  },
+  {
+    "username": "user123",
+    "password": "",
+    "status": 200,
+    "errno": 700,
+    "errmsg": "不对"
+  },
+  {
+    "username": "user123",
+    "password": "123456",
+    "status": 200,
+    "errno": 700,
+    "errmsg": "不对"
+  }
+]
